@@ -47,8 +47,8 @@ const ClientPaymentDashboard = () => {
                 <p className="text-sm text-gray-500 uppercase mb-2 font-medium">Number of Media</p>
                 <p className="text-4xl font-bold text-gray-900">{data?.data?.total_media}</p>
               </div>
-              <div className="w-14 h-14 bg-cyan-50 rounded-full flex items-center justify-center">
-                <FaRegUserCircle size={36} color="oklch(78.9% 0.154 211.53)" />
+              <div className="w-14 h-14 bg-brand-soft rounded-full flex items-center justify-center">
+                <FaRegUserCircle size={36} color="var(--brand)" />
               </div>
             </div>
           </div>
@@ -60,8 +60,8 @@ const ClientPaymentDashboard = () => {
                 <p className="text-sm text-gray-500 uppercase mb-2 font-medium">Number of Total Leads</p>
                 <p className="text-4xl font-bold text-gray-900">{data?.data?.total_leads}</p>
               </div>
-              <div className="w-14 h-14 bg-cyan-50 rounded-full flex items-center justify-center">
-                <HiOutlineBriefcase color="oklch(78.9% 0.154 211.53)" size={36} />
+              <div className="w-14 h-14 bg-brand-soft rounded-full flex items-center justify-center">
+                <HiOutlineBriefcase color="var(--brand)" size={36} />
               </div>
             </div>
           </div>
@@ -78,8 +78,8 @@ const ClientPaymentDashboard = () => {
                   <p className="text-xs text-gray-500 uppercase mb-2 font-medium">Total Payable</p>
                   <p className="text-2xl font-bold text-gray-900">{data?.data?.total_payable}</p>
                 </div>
-                <div className="w-12 h-12 bg-cyan-50 rounded-full flex items-center justify-center">
-                  <TbCoinTaka color="oklch(78.9% 0.154 211.53)" size={36} />
+                <div className="w-12 h-12 bg-brand-soft rounded-full flex items-center justify-center">
+                  <TbCoinTaka color="var(--brand)" size={36} />
                 </div>
               </div>
             </div>
@@ -93,8 +93,8 @@ const ClientPaymentDashboard = () => {
                     {data?.data?.already_spent ? data?.data?.already_spent : "0.00"}
                   </p>
                 </div>
-                <div className="w-12 h-12 bg-cyan-50 rounded-full flex items-center justify-center">
-                  <TbCoinTaka color="oklch(78.9% 0.154 211.53)" size={36} />
+                <div className="w-12 h-12 bg-brand-soft rounded-full flex items-center justify-center">
+                  <TbCoinTaka color="var(--brand)" size={36} />
                 </div>
               </div>
             </div>
@@ -108,8 +108,8 @@ const ClientPaymentDashboard = () => {
                     {data?.data?.cumulative_bonus ? data?.data?.cumulative_bonus : "0.00"}
                   </p>
                 </div>
-                <div className="w-12 h-12 bg-cyan-50 rounded-full flex items-center justify-center">
-                  <TbCoinTaka color="oklch(78.9% 0.154 211.53)" size={36} />
+                <div className="w-12 h-12 bg-brand-soft rounded-full flex items-center justify-center">
+                  <TbCoinTaka color="var(--brand)" size={36} />
                 </div>
               </div>
             </div>
@@ -131,7 +131,7 @@ const ClientPaymentDashboard = () => {
               </div>
               <div className="w-full bg-gray-100 rounded-full h-2">
                 <div
-                  className="bg-cyan-400 h-2 rounded-full transition-all duration-300"
+                  className="bg-brand h-2 rounded-full transition-all duration-300"
                   style={{
                     width: `${
                       (Number(data.data.pending_leads) /
@@ -155,7 +155,7 @@ const ClientPaymentDashboard = () => {
               </div>
               <div className="w-full bg-gray-100 rounded-full h-2">
                 <div
-                  className="bg-cyan-400 h-2 rounded-full transition-all duration-300"
+                  className="bg-brand h-2 rounded-full transition-all duration-300"
                   style={{
                     width: `${
                       (Number(data.data.verified_leads) /
@@ -179,7 +179,7 @@ const ClientPaymentDashboard = () => {
               </div>
               <div className="w-full bg-gray-100 rounded-full h-2">
                 <div
-                  className="bg-cyan-400 h-2 rounded-full transition-all duration-300"
+                  className="bg-brand h-2 rounded-full transition-all duration-300"
                   style={{
                     width: `${
                       (Number(data.data.rejected_leads) /
@@ -203,7 +203,7 @@ const ClientPaymentDashboard = () => {
               </div>
               <div className="w-full bg-gray-100 rounded-full h-2">
                 <div
-                  className="bg-cyan-400 h-2 rounded-full transition-all duration-300"
+                  className="bg-brand h-2 rounded-full transition-all duration-300"
                   style={{
                     width: `${
                       (Number(data.data.won_leads) /
@@ -227,7 +227,7 @@ const ClientPaymentDashboard = () => {
               </div>
               <div className="w-full bg-gray-100 rounded-full h-2">
                 <div
-                  className="bg-cyan-400 h-2 rounded-full transition-all duration-300"
+                  className="bg-brand h-2 rounded-full transition-all duration-300"
                   style={{
                     width: `${
                       (Number(data.data.lost_leads) /

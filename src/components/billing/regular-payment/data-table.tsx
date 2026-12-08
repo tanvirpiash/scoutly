@@ -160,7 +160,7 @@ function RegularPaymentsDataTableContent() {
                 <TableRow
                   key={`${row.original.media_payable_id}-${rowIndex}`}
                   data-state={row.getIsSelected() && "selected"}
-                  className="even:bg-[#F5F7FA]"
+                  className="even:bg-brand-soft/50"
                 >
                   {row.getVisibleCells().map((cell, cellIndex) => (
                     <TableCell
@@ -207,7 +207,7 @@ function RegularPaymentsLoadingFallback() {
       </div>
       <div className="rounded-md border">
         <div className="p-4 space-y-3">
-          <Skeleton className="h-12 w-full bg-[#020657]/10" />
+          <Skeleton className="h-12 w-full bg-brand-deep/10" />
           <Skeleton className="h-10 w-full" />
           <Skeleton className="h-10 w-full" />
           <Skeleton className="h-10 w-full" />

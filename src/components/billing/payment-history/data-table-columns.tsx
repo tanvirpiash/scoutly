@@ -127,20 +127,20 @@ export const PaymentHistoryColumns: ColumnDef<Payment>[] = [
 
       switch (bankingType) {
         case "bKash":
-          color = "#F1388B";
+          color = "var(--bank-bkash)";
           break;
         case "Nagad":
-          color = "#FF0022";
+          color = "var(--bank-nagad)";
           break;
         case "Rocket":
-          color = "#7400AA";
+          color = "var(--bank-rocket)";
           break;
         default:
-          color = "#0000E8";
+          color = "var(--bank-upay)";
           break;
       }
       return (
-        <Badge variant="default" style={{ background: `${color}1A` }}>
+        <Badge variant="default" style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
           <span style={{ color: color }}>{bankingType}</span>
         </Badge>
       );
@@ -188,17 +188,17 @@ export const PaymentHistoryColumns: ColumnDef<Payment>[] = [
 
       switch (paymentType) {
         case "Regular":
-          color = "#F1388B";
+          color = "var(--bank-bkash)";
           break;
         case "Cash":
-          color = "#FF0022";
+          color = "var(--bank-nagad)";
           break;
         default:
-          color = "#0000E8";
+          color = "var(--bank-upay)";
           break;
       }
       return (
-        <Badge variant="default" style={{ background: `${color}1A` }}>
+        <Badge variant="default" style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
           <span style={{ color: color }}>{paymentType}</span>
         </Badge>
       );

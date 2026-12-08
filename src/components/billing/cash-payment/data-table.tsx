@@ -161,7 +161,7 @@ function CashPaymentDataTableContent() {
                 <TableRow
                   key={`${row.original.lead_uuid}-${rowIndex}`}
                   data-state={row.getIsSelected() && "selected"}
-                  className="even:bg-[#F5F7FA]"
+                  className="even:bg-brand-soft/50"
                 >
                   {row.getVisibleCells().map((cell, cellIndex) => (
                     <TableCell
@@ -178,7 +178,7 @@ function CashPaymentDataTableContent() {
                     {row.original.attachment_url ? (
                       <a
                         href={row.original.attachment_url}
-                        className="hover:cursor-pointer flex items-center justify-center bg-[#6259CA] hover:bg-[#6259CA]/60 h-7 w-7 rounded-lg"
+                        className="hover:cursor-pointer flex items-center justify-center bg-brand hover:bg-brand/60 h-7 w-7 rounded-lg"
                         target="_blank"
                       >
                         <MdFilePresent color="white" size={14} />
@@ -221,7 +221,7 @@ function CashPaymentLoadingFallback() {
       </div>
       <div className="rounded-md border">
         <div className="p-4 space-y-3">
-          <Skeleton className="h-12 w-full bg-[#020657]/10" />
+          <Skeleton className="h-12 w-full bg-brand-deep/10" />
           <Skeleton className="h-10 w-full" />
           <Skeleton className="h-10 w-full" />
           <Skeleton className="h-10 w-full" />

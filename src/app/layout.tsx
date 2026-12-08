@@ -1,13 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
 
 import { Toaster } from "@/components/ui/sonner";
 import { TRPCReactProvider } from "@/trpc/react";
+import { brand, brandCssVariables } from "@/lib/brand";
 import "./globals.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+});
+
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
+  subsets: ["latin"],
+  weight: ["500", "700"],
 });
 
 const geistMono = Geist_Mono({
@@ -37,7 +44,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
-export const viewport: Viewport = { themeColor: "#005A76" };
+export const viewport: Viewport = { themeColor: brand.brandStrong };
 
 export default function RootLayout({
   children,
@@ -46,7 +53,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#E5E7EB]`}>
+      <head>
+        {/* Brand colours from src/lib/brand.ts, used by the Tailwind tokens in globals.css. */}
+        <style>{brandCssVariables()}</style>
+      </head>
+      <body className={`${geistSans.variable} ${geistMono.variable} ${spaceGrotesk.variable} antialiased bg-surface`}>
         <TRPCReactProvider>{children}</TRPCReactProvider>
         <Toaster />
       </body>

@@ -138,21 +138,21 @@ export const LeadsColumns: ColumnDef<LeadItem>[] = [
 
       switch (type) {
         case "Buyer":
-          color = "#0097C5";
+          color = "var(--brand)";
           break;
         case "Seller":
-          color = "#6259CA";
+          color = "var(--brand-accent)";
           break;
         case "Tenant":
-          color = "#19B159";
+          color = "var(--success)";
           break;
         default:
-          color = "#DE5D43";
+          color = "var(--warning)";
           break;
       }
 
       return (
-        <Badge variant='default' style={{ background: `${color}1A` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
           <span style={{ color: color }}>{type}</span>
         </Badge>
       );
@@ -202,14 +202,14 @@ export const LeadsColumns: ColumnDef<LeadItem>[] = [
 
       switch (paymentStatus) {
         case "Paid":
-          color = "#19B159";
+          color = "var(--success)";
           break;
         default:
-          color = "#D73E5B";
+          color = "var(--danger)";
           break;
       }
       return (
-        <Badge variant='default' style={{ background: `${color}1A` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
           <span style={{ color: color }}>{paymentStatus}</span>
         </Badge>
       );
@@ -225,17 +225,17 @@ export const LeadsColumns: ColumnDef<LeadItem>[] = [
 
       switch (status) {
         case "Pending":
-          color = "#9E9E9E";
+          color = "var(--neutral)";
           break;
         case "Verified":
-          color = "#0097C4";
+          color = "var(--brand)";
           break;
         default:
-          color = "#D73E5B";
+          color = "var(--danger)";
           break;
       }
       return (
-        <Badge variant='default' style={{ background: `${color}1A` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
           <span style={{ color: color }}>{status}</span>
         </Badge>
       );
@@ -251,20 +251,20 @@ export const LeadsColumns: ColumnDef<LeadItem>[] = [
 
       switch (result) {
         case "Pending":
-          color = "#9E9E9E";
+          color = "var(--neutral)";
           break;
         case "Won":
-          color = "#00649C";
+          color = "var(--brand-strong)";
           break;
         case "Lost":
-          color = "#DE5D43";
+          color = "var(--warning)";
           break;
         default:
-          color = "#DE5D43";
+          color = "var(--warning)";
           break;
       }
       return (
-        <Badge variant='default' style={{ background: `${color}1A` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
           <span style={{ color: color }}>{result}</span>
         </Badge>
       );

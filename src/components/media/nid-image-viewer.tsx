@@ -93,7 +93,7 @@ export default function NIDImageView({ mediaItem }: { mediaItem: MediaItem }) {
               <Button
                 type='button'
                 variant='ghost'
-                className='hover:cursor-pointer relative bg-[#6259CA] hover:bg-[#6259CA]/60 h-7 w-7'
+                className='hover:cursor-pointer relative bg-brand hover:bg-brand/60 h-7 w-7'
               />
             }
           >
@@ -137,7 +137,7 @@ export default function NIDImageView({ mediaItem }: { mediaItem: MediaItem }) {
         <Button
           type='button'
           variant='ghost'
-          className='hover:cursor-pointer relative bg-[#6259CA] hover:bg-[#6259CA]/60 h-7 w-7'
+          className='hover:cursor-pointer relative bg-brand hover:bg-brand/60 h-7 w-7'
           disabled
         >
           <MdFilePresent color='white' size={14} />

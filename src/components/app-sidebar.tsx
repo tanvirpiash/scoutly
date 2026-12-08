@@ -61,7 +61,7 @@ const data = {
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   return (
     <Sidebar collapsible="icon" className="top-(--header-height) h-[calc(100svh-var(--header-height))]!" {...props}>
-      <SidebarContent className="bg-white">
+      <SidebarContent className="bg-chrome">
         <NavMain items={data.navMain} />
       </SidebarContent>
     </Sidebar>

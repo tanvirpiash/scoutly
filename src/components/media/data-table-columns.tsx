@@ -146,20 +146,20 @@ export const MediaItemColumns: ColumnDef<MediaItem>[] = [
 
       switch (mobileBanking) {
         case "bKash":
-          color = "#F1388B";
+          color = "var(--bank-bkash)";
           break;
         case "Nagad":
-          color = "#FF0022";
+          color = "var(--bank-nagad)";
           break;
         case "Rocket":
-          color = "#7400AA";
+          color = "var(--bank-rocket)";
           break;
         default:
-          color = "#0000E8";
+          color = "var(--bank-upay)";
           break;
       }
       return (
-        <Badge variant='default' style={{ background: `${color}1A` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
           <span style={{ color: color }}>{mobileBanking}</span>
         </Badge>
       );
@@ -227,15 +227,15 @@ export const MediaItemColumns: ColumnDef<MediaItem>[] = [
       let color: string;
 
       if (verificationRate >= 0 && verificationRate < 50) {
-        color = "#DE5D43";
+        color = "var(--warning)";
       } else if (verificationRate >= 50 && verificationRate < 80) {
-        color = "#19B159";
+        color = "var(--success)";
       } else {
-        color = "#6259CA";
+        color = "var(--brand-accent)";
       }
 
       return (
-        <Badge variant='default' style={{ background: `${color}1A` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
           <span style={{ color: color }}>{verificationRate}%</span>
         </Badge>
       );
@@ -250,15 +250,15 @@ export const MediaItemColumns: ColumnDef<MediaItem>[] = [
       let color: string;
 
       if (successRate >= 0 && successRate < 50) {
-        color = "#DE5D43";
+        color = "var(--warning)";
       } else if (successRate >= 50 && successRate < 80) {
-        color = "#19B159";
+        color = "var(--success)";
       } else {
-        color = "#6259CA";
+        color = "var(--brand-accent)";
       }
 
       return (
-        <Badge variant='default' style={{ background: `${color}1A` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
           <span style={{ color: color }}>{successRate}%</span>
         </Badge>
       );

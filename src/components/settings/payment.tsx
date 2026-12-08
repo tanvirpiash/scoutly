@@ -56,7 +56,7 @@ export default function PaymentSettingsForm({
   }
 
   return (
-    <div className="max-w-2xl shadow-[0px_10px_30px_0px_#6259CA0D] rounded-xl p-6">
+    <div className="max-w-2xl shadow-[0px_10px_30px_0px] shadow-brand/5 rounded-xl p-6">
       <div className="mb-8">
         <h2 className="flex items-center justify-start text-lg font-semibold">Payment Settings</h2>
       </div>

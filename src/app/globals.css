@@ -4,6 +4,28 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+    /* Brand palette: values come from src/lib/brand.ts (injected as CSS variables by the root layout). */
+    --color-brand: var(--brand);
+    --color-brand-strong: var(--brand-strong);
+    --color-brand-deep: var(--brand-deep);
+    --color-brand-soft: var(--brand-soft);
+    --color-brand-accent: var(--brand-accent);
+    --color-brand-foreground: var(--brand-foreground);
+    --color-highlight: var(--highlight);
+    --color-chrome: var(--chrome);
+    --color-chrome-foreground: var(--chrome-foreground);
+    --font-display: var(--font-space-grotesk);
+    --color-success: var(--success);
+    --color-danger: var(--danger);
+    --color-warning: var(--warning);
+    --color-info: var(--info);
+    --color-neutral: var(--neutral);
+    --color-surface: var(--surface);
+    --color-subtle: var(--subtle);
+    --color-bank-bkash: var(--bank-bkash);
+    --color-bank-nagad: var(--bank-nagad);
+    --color-bank-rocket: var(--bank-rocket);
+    --color-bank-upay: var(--bank-upay);
     --color-background: var(--background);
     --color-foreground: var(--foreground);
     --font-sans: var(--font-geist-sans);
@@ -52,8 +74,8 @@
     --card-foreground: oklch(0.13 0.028 261.692);
     --popover: oklch(1 0 0);
     --popover-foreground: oklch(0.13 0.028 261.692);
-    --primary: oklch(0.6322 0.1242 228.69);
-    --primary-foreground: oklch(0.985 0.002 247.839);
+    --primary: var(--brand);
+    --primary-foreground: var(--brand-foreground);
     --secondary: oklch(0.967 0.003 264.542);
     --secondary-foreground: oklch(0.21 0.034 264.665);
     --muted: oklch(0.967 0.003 264.542);
@@ -63,20 +85,20 @@
     --destructive: oklch(0.577 0.245 27.325);
     --border: oklch(0.928 0.006 264.531);
     --input: oklch(0.928 0.006 264.531);
-    --ring: oklch(0.707 0.022 261.325);
+    --ring: var(--brand);
     --chart-1: oklch(0.646 0.222 41.116);
     --chart-2: oklch(0.6 0.118 184.704);
     --chart-3: oklch(0.398 0.07 227.392);
     --chart-4: oklch(0.828 0.189 84.429);
     --chart-5: oklch(0.769 0.188 70.08);
-    --sidebar: oklch(0.985 0.002 247.839);
-    --sidebar-foreground: oklch(0.13 0.028 261.692);
-    --sidebar-primary: oklch(0.21 0.034 264.665);
-    --sidebar-primary-foreground: oklch(0.985 0.002 247.839);
-    --sidebar-accent: oklch(0.967 0.003 264.542);
-    --sidebar-accent-foreground: oklch(0.21 0.034 264.665);
-    --sidebar-border: oklch(0.928 0.006 264.531);
-    --sidebar-ring: oklch(0.707 0.022 261.325);
+    --sidebar: var(--chrome);
+    --sidebar-foreground: var(--chrome-foreground);
+    --sidebar-primary: var(--brand);
+    --sidebar-primary-foreground: var(--brand-foreground);
+    --sidebar-accent: color-mix(in oklch, var(--chrome-foreground) 10%, transparent);
+    --sidebar-accent-foreground: var(--chrome-foreground);
+    --sidebar-border: color-mix(in oklch, var(--chrome-foreground) 12%, transparent);
+    --sidebar-ring: var(--brand);
 }
 
 .dark {
@@ -116,5 +138,13 @@
 @layer base {
     * {
         @apply border-border outline-ring/50;
+    }
+}
+
+/* Display type (Space Grotesk) for page titles; body stays Geist. */
+@layer base {
+    h1, h2 {
+        font-family: var(--font-display);
+        letter-spacing: -0.01em;
     }
 }

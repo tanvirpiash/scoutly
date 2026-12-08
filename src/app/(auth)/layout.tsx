@@ -6,8 +6,10 @@ export default async function AuthLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <section className="grid grid-cols-10 min-h-svh bg-linear-to-b from-[#0097C5] via-[#004D63] to-[#0A323F] md:bg-white">
-      <div className="hidden md:col-start-1 md:col-end-6 lg:col-start-1 lg:col-end-7 relative bg-linear-to-b from-[#0097C5] via-[#004D63] to-[#0A323F] md:flex items-center justify-center">
+    <section className="grid grid-cols-10 min-h-svh bg-brand-deep md:bg-white">
+      <div className="hidden md:col-start-1 md:col-end-6 lg:col-start-1 lg:col-end-7 relative overflow-hidden bg-brand-deep md:flex items-center justify-center">
+        {/* Coral signal glow behind the logo */}
+        <div aria-hidden className="pointer-events-none absolute -left-1/4 top-1/4 size-[70vh] rounded-full bg-brand/25 blur-[120px]" />
         <BrandLogo tone="light" size="xl" tagline="Lead referrals & payouts for field scouts" />
         <div className="absolute left-0 bottom-0 w-[15vw]">
           {/* eslint-disable-next-line @next/next/no-img-element */}

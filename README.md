@@ -56,6 +56,13 @@ mobile app). Each upload (`recordings.upload` → `src/server/services/recording
   Brave blocks Web Push by default: enable *Use Google services for push messaging* in
   `brave://settings/privacy`.
 
+## Branding
+
+All colours live in **`src/lib/brand.ts`**. The root layout turns them into CSS variables, Tailwind
+exposes them as utilities (`bg-brand`, `text-success`, `bg-brand-soft`…), and the browser theme colour
+and PWA manifest read them too. After changing colours, regenerate the logo, favicons, app icons and
+social card with `bun run brand:images`.
+
 ## Scripts
 
 | Script | What it does |
@@ -65,6 +72,7 @@ mobile app). Each upload (`recordings.upload` → `src/server/services/recording
 | `bun run db:migrate` | Apply migrations (also done on server start) |
 | `bun run db:seed` | Create the first superadmin |
 | `bun run demo:seed` | Reset to the demo data set (+ demo login) |
+| `bun run brand:images` | Regenerate logo, icons and social card from `src/lib/brand.ts` |
 | `bun run db:studio` | Drizzle Studio |
 | `bun run typecheck` | `tsc --noEmit` |
 

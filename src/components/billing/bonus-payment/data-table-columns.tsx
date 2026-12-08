@@ -117,20 +117,20 @@ export const BonusPaymentColumns: ColumnDef<BonusPaymentRecord>[] = [
 
       switch (mobileBanking) {
         case "bKash":
-          color = "#F1388B";
+          color = "var(--bank-bkash)";
           break;
         case "Nagad":
-          color = "#FF0022";
+          color = "var(--bank-nagad)";
           break;
         case "Rocket":
-          color = "#7400AA";
+          color = "var(--bank-rocket)";
           break;
         default:
-          color = "#0000E8";
+          color = "var(--bank-upay)";
           break;
       }
       return (
-        <Badge variant="default" style={{ background: `${color}1A` }}>
+        <Badge variant="default" style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
           <span style={{ color: color }}>{mobileBanking}</span>
         </Badge>
       );

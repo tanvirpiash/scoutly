@@ -15,7 +15,7 @@ export const editorTheme: EditorThemeClasses = {
   },
   paragraph: "leading-7 [&:not(:first-child)]:mt-6",
   quote: "mt-6 border-l-2 pl-6 italic",
-  link: "text-blue-600 hover:underline hover:cursor-pointer",
+  link: "text-brand hover:underline hover:cursor-pointer",
   list: {
     checklist: "relative",
     listitem: "mx-8",
@@ -43,7 +43,7 @@ export const editorTheme: EditorThemeClasses = {
       "list-outside !list-disc",
     ],
   },
-  hashtag: "text-blue-600 bg-blue-100 rounded-md px-1",
+  hashtag: "text-brand bg-brand-soft rounded-md px-1",
   text: {
     bold: "font-bold",
     code: "bg-gray-100 p-1 rounded-md",

@@ -57,7 +57,7 @@ export default function ChangeStatusForm({ mediaItem }: { mediaItem: MediaItem }
         <AlertDialogTrigger render={<Button type='button' variant='ghost' className='' />}>
           <div className='flex items-center gap-2 justify-start'>
             <Switch
-              className='data-checked:bg-[#0097C5]'
+              className='data-checked:bg-brand'
               defaultChecked={mediaItem.status.toLowerCase() === "active" ? true : false}
               id='status'
             />

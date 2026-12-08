@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils";
 
-/** Scoutly mark: a map pin with a house (field scouts referring property leads). */
+/** Scoutly mark: a scout sending out signal waves. */
 export function LogoMark({ className }: { className?: string }) {
   // eslint-disable-next-line @next/next/no-img-element
   return <img src='/logo.svg' alt='' aria-hidden className={cn("size-8 shrink-0", className)} />;
@@ -32,9 +32,9 @@ export function BrandLogo({
       <div className='flex flex-col'>
         <span
           className={cn(
-            "font-bold leading-none tracking-tight",
+            "font-display font-bold leading-none tracking-tight",
             s.text,
-            tone === "light" ? "text-white" : "text-[#005A76]",
+            tone === "light" ? "text-chrome-foreground" : "text-brand-deep",
           )}
         >
           Scoutly

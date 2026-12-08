@@ -73,7 +73,7 @@ export default function UpdateLeadForm({ leadItem }: { leadItem: LeadItem }) {
             <Button
               type='button'
               variant='ghost'
-              className='hover:cursor-pointer relative bg-[#01B8FF] hover:bg-[#01B8FF]/60 h-7 w-7'
+              className='hover:cursor-pointer relative bg-brand hover:bg-brand/60 h-7 w-7'
             />
           }
         >

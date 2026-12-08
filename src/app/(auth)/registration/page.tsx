@@ -39,8 +39,8 @@ const ResitrationPage = () => {
       <form onSubmit={form.handleSubmit(onSubmit)} className="pt-12 pb-24 px-6 bg-white flex flex-col gap-4">
         <BrandLogo className="mx-auto md:hidden" />
         <fieldset className="mb-11">
-          <h2 className="text-[#333333] text-2xl font-semibold text-center md:text-left mb-2.5">Hello!</h2>
-          <p className="text-[#333333] text-base font-normal text-center md:text-left">Create Your Account</p>
+          <h2 className="text-foreground text-2xl font-semibold text-center md:text-left mb-2.5">Hello!</h2>
+          <p className="text-foreground text-base font-normal text-center md:text-left">Create Your Account</p>
         </fieldset>
         <>
           <FormField
@@ -49,9 +49,9 @@ const ResitrationPage = () => {
             render={({ field }) => (
               <FormItem className="flex flex-col w-full">
                 <FormControl>
-                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-[#979797] focus-within:border-[#38AACF]">
+                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-subtle focus-within:border-brand">
                     <label htmlFor="name">
-                      <User className="group-focus:text-[#38AACF] text-[#979797]" />
+                      <User className="group-focus:text-brand text-subtle" />
                     </label>
                     <input {...field} type="text" className="border-none outline-none" placeholder="Name" />
                   </fieldset>
@@ -68,9 +68,9 @@ const ResitrationPage = () => {
             render={({ field }) => (
               <FormItem className="flex flex-col w-full">
                 <FormControl>
-                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-[#979797] focus-within:border-[#38AACF]">
+                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-subtle focus-within:border-brand">
                     <label htmlFor="email">
-                      <AiOutlineMail className="group-focus:text-[#38AACF] text-[#979797]" />
+                      <AiOutlineMail className="group-focus:text-brand text-subtle" />
                     </label>
                     <input {...field} type="email" className="border-none outline-none" placeholder="Email" />
                   </fieldset>
@@ -87,9 +87,9 @@ const ResitrationPage = () => {
             render={({ field }) => (
               <FormItem className="flex flex-col w-full">
                 <FormControl>
-                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-[#979797] focus-within:border-[#38AACF] mb-4">
+                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-subtle focus-within:border-brand mb-4">
                     <label htmlFor="password">
-                      <IoLockOpenOutline className="group-focus:text-[#38AACF] text-[#979797]" />
+                      <IoLockOpenOutline className="group-focus:text-brand text-subtle" />
                     </label>
                     <input {...field} type="password" className="border-none outline-none" placeholder="Password" />
                   </fieldset>
@@ -106,9 +106,9 @@ const ResitrationPage = () => {
             render={({ field }) => (
               <FormItem className="flex flex-col w-full">
                 <FormControl>
-                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-[#979797] focus-within:border-[#38AACF] mb-4">
+                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-subtle focus-within:border-brand mb-4">
                     <label htmlFor="confirm_password">
-                      <IoLockOpenOutline className="group-focus:text-[#38AACF] text-[#979797]" />
+                      <IoLockOpenOutline className="group-focus:text-brand text-subtle" />
                     </label>
                     <input {...field} type="password" className="border-none outline-none" placeholder="Password" />
                   </fieldset>
@@ -119,7 +119,7 @@ const ResitrationPage = () => {
           />
         </>
         <button
-          className="bg-linear-to-r from-[#005A76] to-[#00A0D1] rounded-4xl text-white font-semibold text-lg py-4 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer hover:opacity-80 transition-colors duration-300"
+          className="bg-brand hover:bg-brand/90 rounded-4xl text-brand-foreground font-semibold text-lg py-4 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer hover:opacity-80 transition-colors duration-300"
           disabled={!form.formState.isValid}
           type="submit"
         >

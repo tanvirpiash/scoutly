@@ -129,20 +129,20 @@ export const RegularPaymentsColumns: ColumnDef<RegularPaymentRecord>[] = [
 
       switch (mobileBanking) {
         case "bKash":
-          color = "#F1388B";
+          color = "var(--bank-bkash)";
           break;
         case "Nagad":
-          color = "#FF0022";
+          color = "var(--bank-nagad)";
           break;
         case "Rocket":
-          color = "#7400AA";
+          color = "var(--bank-rocket)";
           break;
         default:
-          color = "#0000E8";
+          color = "var(--bank-upay)";
           break;
       }
       return (
-        <Badge variant="default" className="bg-[#efeefa]">
+        <Badge variant="default" className="bg-brand-soft">
           <span style={{ color: color }}>{mobileBanking}</span>
         </Badge>
       );

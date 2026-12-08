@@ -33,7 +33,7 @@ export default function MediaRecordings({ mediaItem }: { mediaItem: MediaItem })
               size='sm'
               type='button'
               variant='ghost'
-              className='hover:cursor-pointer relative bg-[#0097C4] hover:bg-[#0097C4]/60 h-7 w-7 p-0'
+              className='hover:cursor-pointer relative bg-brand hover:bg-brand/60 h-7 w-7 p-0'
             />
           }
         >

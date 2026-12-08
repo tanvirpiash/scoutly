@@ -48,7 +48,7 @@ export function NavMain({
               <SidebarMenuItem
                 className={`${open ? "ml-4" : "ml-8"}`}
                 style={{
-                  background: item.url === pathname ? "#e5e7eb" : "white",
+                  background: item.url === pathname ? "var(--surface)" : "var(--chrome)",
                   padding: !open ? "12px 0 12px 12px" : "0px",
                   borderRadius: "16px 0 0 16px",
                 }}
@@ -64,7 +64,7 @@ export function NavMain({
                   className={`flex items-center gap-3 relative py-2 focus-visible:ring-0!`}
                   style={{
                     justifyContent: open ? "flex-start" : "center",
-                    background: item.url === pathname ? "#e5e7eb" : "white",
+                    background: item.url === pathname ? "var(--surface)" : "var(--chrome)",
                     zIndex: item.url === pathname ? 10 : "auto",
                     borderRadius: !open ? "100%" : "12px",
                   }}
@@ -82,15 +82,15 @@ export function NavMain({
               }
             >
               <div
-                style={{ background: item.url === pathname ? "#0097C5" : "white" }}
+                style={{ background: item.url === pathname ? "var(--brand)" : "transparent" }}
                 className={`flex items-center justify-center rounded-full p-3 ${
                   item.url === pathname && "shadow-[0px_5px_10px_0px_rgba(0,0,0,0.2)"
                 }]`}
               >
-                <item.icon size={17} color={item.url === pathname ? "white" : "black"} />
+                <item.icon size={17} color={item.url === pathname ? "var(--brand-foreground)" : "var(--chrome-foreground)"} />
               </div>
               <span
-                className={`text-base font-medium ${item.url === pathname ? "text-[#0097C5]" : "text-black"}`}
+                className={`text-base font-medium ${item.url === pathname ? "text-brand-deep font-semibold" : "text-chrome-foreground/80"}`}
                 style={{ display: open ? "inline-block" : "none" }}
               >
                 {item.title}
@@ -98,11 +98,11 @@ export function NavMain({
             </SidebarMenuButton>
             {item.url === pathname && (
               <>
-                <span className='absolute -top-6 right-0 h-6 w-6 bg-[#e5e7eb] z-10'>
-                  <span className='absolute top-0 right-0 h-6 w-6 bg-white rounded-br-full' />
+                <span className='absolute -top-6 right-0 h-6 w-6 bg-surface z-10'>
+                  <span className='absolute top-0 right-0 h-6 w-6 bg-chrome rounded-br-full' />
                 </span>
-                <span className='absolute -bottom-6 right-0 h-6 w-6 bg-[#e5e7eb] z-10'>
-                  <span className='absolute bottom-0 right-0 h-6 w-6 bg-white rounded-tr-full' />
+                <span className='absolute -bottom-6 right-0 h-6 w-6 bg-surface z-10'>
+                  <span className='absolute bottom-0 right-0 h-6 w-6 bg-chrome rounded-tr-full' />
                 </span>
               </>
             )}

@@ -13,7 +13,8 @@
     "db:migrate": "bun scripts/migrate.ts",
     "db:seed": "bun scripts/seed.ts",
     "db:studio": "drizzle-kit studio",
-    "demo:seed": "bun scripts/demo-seed.ts"
+    "demo:seed": "bun scripts/demo-seed.ts",
+    "brand:images": "bun scripts/generate-brand.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

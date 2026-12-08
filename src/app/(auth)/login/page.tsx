@@ -62,8 +62,8 @@ const LoginPage = () => {
       <form onSubmit={form.handleSubmit(onSubmit)} className="pt-12 pb-24 px-6 bg-white flex flex-col gap-4">
         <BrandLogo className="mx-auto md:hidden" />
         <fieldset className="mb-11">
-          <h2 className="text-[#333333] text-2xl font-semibold text-center md:text-left mb-2.5">Hello Again!</h2>
-          <p className="text-[#333333] text-base font-normal text-center md:text-left">Welcome Back</p>
+          <h2 className="text-foreground text-2xl font-semibold text-center md:text-left mb-2.5">Hello Again!</h2>
+          <p className="text-foreground text-base font-normal text-center md:text-left">Welcome Back</p>
         </fieldset>
         <>
           <FormField
@@ -72,9 +72,9 @@ const LoginPage = () => {
             render={({ field }) => (
               <FormItem className="flex flex-col w-full">
                 <FormControl>
-                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-[#979797] focus-within:border-[#38AACF]">
+                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-subtle focus-within:border-brand">
                     <label htmlFor="identifier">
-                      <AiOutlineMail className="group-focus:text-[#38AACF] text-[#979797]" />
+                      <AiOutlineMail className="group-focus:text-brand text-subtle" />
                     </label>
                     <input {...field} type="text" className="border-none outline-none" placeholder="Email" />
                   </fieldset>
@@ -91,9 +91,9 @@ const LoginPage = () => {
             render={({ field }) => (
               <FormItem className="flex flex-col w-full">
                 <FormControl>
-                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-[#979797] focus-within:border-[#38AACF] mb-4">
+                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-subtle focus-within:border-brand mb-4">
                     <label htmlFor="password">
-                      <IoLockOpenOutline className="group-focus:text-[#38AACF] text-[#979797]" />
+                      <IoLockOpenOutline className="group-focus:text-brand text-subtle" />
                     </label>
                     <input {...field} type="password" className="border-none outline-none" placeholder="Password" />
                   </fieldset>
@@ -104,7 +104,7 @@ const LoginPage = () => {
           />
         </>
         <button
-          className="bg-linear-to-r from-[#005A76] to-[#00A0D1] rounded-4xl text-white font-semibold text-lg py-4 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer hover:opacity-80 transition-colors duration-300"
+          className="bg-brand hover:bg-brand/90 rounded-4xl text-brand-foreground font-semibold text-lg py-4 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer hover:opacity-80 transition-colors duration-300"
           disabled={!form.formState.isValid || pending}
           type="submit"
         >
@@ -116,11 +116,11 @@ const LoginPage = () => {
               type="button"
               onClick={tryDemo}
               disabled={pending}
-              className="w-full rounded-4xl border-2 border-[#00A0D1] py-3.5 text-lg font-semibold text-[#005A76] transition-colors duration-300 hover:bg-[#00A0D1]/10 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
+              className="w-full rounded-4xl border-2 border-brand py-3.5 text-lg font-semibold text-brand-strong transition-colors duration-300 hover:bg-brand/10 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
             >
               {pending ? "Opening..." : "Try the demo"}
             </button>
-            <p className="text-center text-xs text-[#6b7280]">
+            <p className="text-center text-xs text-muted-foreground">
               Signs you in as a demo admin with sample data. Changes are reset every night.
             </p>
           </div>
