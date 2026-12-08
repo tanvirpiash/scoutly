@@ -14,7 +14,9 @@
     --color-highlight: var(--highlight);
     --color-chrome: var(--chrome);
     --color-chrome-foreground: var(--chrome-foreground);
-    --font-display: var(--font-space-grotesk);
+    --color-paper: var(--paper);
+    --color-rule: var(--rule);
+    --font-display: var(--font-fraunces);
     --color-success: var(--success);
     --color-danger: var(--danger);
     --color-warning: var(--warning);
@@ -65,40 +67,40 @@
     --radius-xl: calc(var(--radius) + 4px);
 }
 
-/*--primary: oklch(0.21 0.034 264.665);*/
 :root {
+    /* Field Journal: paper surfaces, ink text, forest primary, terracotta accent. Brand values come from src/lib/brand.ts. */
     --radius: 0.625rem;
-    --background: oklch(1 0 0);
-    --foreground: oklch(0.13 0.028 261.692);
-    --card: oklch(1 0 0);
-    --card-foreground: oklch(0.13 0.028 261.692);
-    --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.13 0.028 261.692);
+    --background: var(--paper);
+    --foreground: var(--brand-deep);
+    --card: var(--paper);
+    --card-foreground: var(--brand-deep);
+    --popover: var(--paper);
+    --popover-foreground: var(--brand-deep);
     --primary: var(--brand);
     --primary-foreground: var(--brand-foreground);
-    --secondary: oklch(0.967 0.003 264.542);
-    --secondary-foreground: oklch(0.21 0.034 264.665);
-    --muted: oklch(0.967 0.003 264.542);
-    --muted-foreground: oklch(0.551 0.027 264.364);
-    --accent: oklch(0.967 0.003 264.542);
-    --accent-foreground: oklch(0.21 0.034 264.665);
-    --destructive: oklch(0.577 0.245 27.325);
-    --border: oklch(0.928 0.006 264.531);
-    --input: oklch(0.928 0.006 264.531);
+    --secondary: color-mix(in oklch, var(--rule) 55%, var(--paper));
+    --secondary-foreground: var(--brand-deep);
+    --muted: color-mix(in oklch, var(--rule) 45%, var(--paper));
+    --muted-foreground: var(--ink-soft);
+    --accent: color-mix(in oklch, var(--brand-soft) 80%, var(--paper));
+    --accent-foreground: var(--brand-strong);
+    --destructive: var(--danger);
+    --border: var(--rule);
+    --input: color-mix(in oklch, var(--rule) 80%, var(--brand-deep) 8%);
     --ring: var(--brand);
-    --chart-1: oklch(0.646 0.222 41.116);
-    --chart-2: oklch(0.6 0.118 184.704);
-    --chart-3: oklch(0.398 0.07 227.392);
-    --chart-4: oklch(0.828 0.189 84.429);
-    --chart-5: oklch(0.769 0.188 70.08);
+    --chart-1: var(--brand);
+    --chart-2: var(--brand-accent);
+    --chart-3: var(--highlight);
+    --chart-4: var(--info);
+    --chart-5: var(--neutral);
     --sidebar: var(--chrome);
     --sidebar-foreground: var(--chrome-foreground);
-    --sidebar-primary: var(--brand);
-    --sidebar-primary-foreground: var(--brand-foreground);
+    --sidebar-primary: var(--brand-accent);
+    --sidebar-primary-foreground: var(--chrome-foreground);
     --sidebar-accent: color-mix(in oklch, var(--chrome-foreground) 10%, transparent);
     --sidebar-accent-foreground: var(--chrome-foreground);
     --sidebar-border: color-mix(in oklch, var(--chrome-foreground) 12%, transparent);
-    --sidebar-ring: var(--brand);
+    --sidebar-ring: var(--highlight);
 }
 
 .dark {
@@ -141,10 +143,43 @@
     }
 }
 
-/* Display type (Space Grotesk) for page titles; body stays Geist. */
+/* Field Journal type: Fraunces (serif) for titles, Geist for text, Geist Mono for labels and figures. */
 @layer base {
-    h1, h2 {
-        font-family: var(--font-display);
-        letter-spacing: -0.01em;
+    body {
+        @apply bg-surface text-foreground;
+    }
+    h1, h2, h3 {
+        font-family: var(--font-fraunces), Georgia, serif;
+        font-optical-sizing: auto;
+        letter-spacing: -0.015em;
+        color: var(--brand-deep);
+    }
+    h1 {
+        font-weight: 600;
+    }
+    ::selection {
+        background: color-mix(in oklch, var(--highlight) 45%, transparent);
+    }
+}
+
+@layer components {
+    /* Small mono label above a title or figure, like a notebook field label. */
+    .eyebrow {
+        font-family: var(--font-geist-mono), ui-monospace, monospace;
+        font-size: 0.6875rem;
+        line-height: 1rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--muted-foreground);
+    }
+    /* Ruled-paper backdrop for empty areas of the auth page. */
+    .ruled {
+        background-image: repeating-linear-gradient(
+            to bottom,
+            transparent 0,
+            transparent 31px,
+            color-mix(in oklch, var(--rule) 70%, transparent) 31px,
+            color-mix(in oklch, var(--rule) 70%, transparent) 32px
+        );
     }
 }

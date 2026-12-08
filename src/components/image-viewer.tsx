@@ -70,7 +70,7 @@ export default function ImageViewer({ src, alt = "Image" }: ImageViewerProps) {
       {/* Main Image Container */}
       <div
         ref={containerRef}
-        className="relative overflow-hidden rounded-lg border border-gray-200 bg-gray-50 shrink-0"
+        className="relative overflow-hidden rounded-lg border border-rule bg-muted shrink-0"
         style={{ width: "500px", height: "500px" }}
         onMouseDown={handleMouseDown}
         onMouseMove={handleMouseMove}
@@ -99,7 +99,7 @@ export default function ImageViewer({ src, alt = "Image" }: ImageViewerProps) {
           <button
             onClick={handleZoomIn}
             disabled={zoom >= 3}
-            className="bg-white/90 hover:bg-white text-gray-800 rounded-lg p-2 shadow-lg transition-all hover:scale-110 focus:outline-none focus:ring-2 focus:ring-brand disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100"
+            className="bg-paper/90 hover:bg-paper text-brand-deep rounded-lg p-2 shadow-lg transition-all hover:scale-110 focus:outline-none focus:ring-2 focus:ring-brand disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100"
             aria-label="Zoom in"
           >
             <ZoomIn className="w-5 h-5" />
@@ -107,14 +107,14 @@ export default function ImageViewer({ src, alt = "Image" }: ImageViewerProps) {
           <button
             onClick={handleZoomOut}
             disabled={zoom <= 0.5}
-            className="bg-white/90 hover:bg-white text-gray-800 rounded-lg p-2 shadow-lg transition-all hover:scale-110 focus:outline-none focus:ring-2 focus:ring-brand disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100"
+            className="bg-paper/90 hover:bg-paper text-brand-deep rounded-lg p-2 shadow-lg transition-all hover:scale-110 focus:outline-none focus:ring-2 focus:ring-brand disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100"
             aria-label="Zoom out"
           >
             <ZoomOut className="w-5 h-5" />
           </button>
           <button
             onClick={handleReset}
-            className="bg-white/90 hover:bg-white text-gray-800 rounded-lg p-2 shadow-lg transition-all hover:scale-110 focus:outline-none focus:ring-2 focus:ring-brand"
+            className="bg-paper/90 hover:bg-paper text-brand-deep rounded-lg p-2 shadow-lg transition-all hover:scale-110 focus:outline-none focus:ring-2 focus:ring-brand"
             aria-label="Reset zoom"
           >
             <RotateCcw className="w-5 h-5" />

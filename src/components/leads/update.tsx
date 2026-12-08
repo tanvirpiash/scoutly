@@ -93,7 +93,7 @@ export default function UpdateLeadForm({ leadItem }: { leadItem: LeadItem }) {
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Media Name <span className='text-red-800'>*</span>
+                        Media Name <span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <div className='w-full'>
@@ -110,7 +110,7 @@ export default function UpdateLeadForm({ leadItem }: { leadItem: LeadItem }) {
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Lead Type <span className='text-red-800'>*</span>
+                        Lead Type <span className='text-danger'>*</span>
                       </FormLabel>
                       <Select onValueChange={field.onChange} value={field.value} name={field.name}>
                         <FormControl>
@@ -137,7 +137,7 @@ export default function UpdateLeadForm({ leadItem }: { leadItem: LeadItem }) {
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Lead Name<span className='text-red-800'>*</span>
+                        Lead Name<span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <Input {...field} type='text' className='w-auto' placeholder='Lead name' />
@@ -152,7 +152,7 @@ export default function UpdateLeadForm({ leadItem }: { leadItem: LeadItem }) {
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Contact Number <span className='text-red-800'>*</span>
+                        Contact Number <span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <Input {...field} type='text' className='w-auto' placeholder='+8801|' />
@@ -241,7 +241,7 @@ export default function UpdateLeadForm({ leadItem }: { leadItem: LeadItem }) {
                 render={({ field }) => (
                   <FormItem>
                     <FormLabel>
-                      Lead Address<span className='text-red-800'>*</span>
+                      Lead Address<span className='text-danger'>*</span>
                     </FormLabel>
                     <FormControl>
                       <Textarea {...field} placeholder='Lead Address' className='resize-none w-full' />

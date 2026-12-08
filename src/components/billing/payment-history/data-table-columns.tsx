@@ -140,7 +140,7 @@ export const PaymentHistoryColumns: ColumnDef<Payment>[] = [
           break;
       }
       return (
-        <Badge variant="default" style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
+        <Badge variant="default" style={{ background: `color-mix(in oklch, ${color} 14%, transparent)` }}>
           <span style={{ color: color }}>{bankingType}</span>
         </Badge>
       );
@@ -198,7 +198,7 @@ export const PaymentHistoryColumns: ColumnDef<Payment>[] = [
           break;
       }
       return (
-        <Badge variant="default" style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
+        <Badge variant="default" style={{ background: `color-mix(in oklch, ${color} 14%, transparent)` }}>
           <span style={{ color: color }}>{paymentType}</span>
         </Badge>
       );

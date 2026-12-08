@@ -127,7 +127,7 @@ function LeadsDataTableContent() {
           <DataTableViewOptions table={table} />
         </div>
       </div>
-      <div className="rounded-md border">
+      <div className="overflow-hidden rounded-xl border border-rule bg-paper">
         <Table>
           <TableHeader className="overflow-hidden">
             <TableRow>
@@ -137,7 +137,7 @@ function LeadsDataTableContent() {
                     style={{
                       left: `${header.column.getStart("left")}px`,
                     }}
-                    className={`${header.column.getIsPinned() === "left" && "sticky z-10 bg-white"}`}
+                    className={`${header.column.getIsPinned() === "left" && "sticky z-10 bg-paper"}`}
                     key={`${header.column.id}-${headerIndex}`}
                   >
                     <div className="flex items-center justify-start gap-1 pr-1">
@@ -169,14 +169,14 @@ function LeadsDataTableContent() {
                 <TableRow
                   key={`${row.original.uuid}-${rowIndex}`}
                   data-state={row.getIsSelected() && "selected"}
-                  className="even:bg-brand-soft/50"
+                  className="even:bg-brand-soft/40"
                 >
                   {row.getVisibleCells().map((cell, cellIndex) => (
                     <TableCell
                       style={{
                         left: `${cell.column.getStart("left")}px`,
                       }}
-                      className={`${cell.column.getIsPinned() === "left" && "sticky z-10 bg-white"}`}
+                      className={`${cell.column.getIsPinned() === "left" && "sticky z-10 bg-paper"}`}
                       key={`${cell.row.original.id}-${rowIndex}-${cellIndex}`}
                     >
                       {flexRender(cell.column.columnDef.cell, cell.getContext())}
@@ -220,9 +220,9 @@ function LeadsLoadingFallback() {
         <Skeleton className="h-10 max-w-sm w-full" />
         <Skeleton className="h-10 w-24" />
       </div>
-      <div className="rounded-md border">
+      <div className="overflow-hidden rounded-xl border border-rule bg-paper">
         <div className="p-4 space-y-3">
-          <Skeleton className="h-12 w-full bg-brand-deep/10" />
+          <Skeleton className="h-12 w-full bg-brand/10" />
           <Skeleton className="h-10 w-full" />
           <Skeleton className="h-10 w-full" />
           <Skeleton className="h-10 w-full" />

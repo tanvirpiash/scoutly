@@ -56,9 +56,9 @@ export default function PaymentSettingsForm({
   }
 
   return (
-    <div className="max-w-2xl shadow-[0px_10px_30px_0px] shadow-brand/5 rounded-xl p-6">
+    <div className="max-w-2xl rounded-xl border border-rule bg-paper p-6">
       <div className="mb-8">
-        <h2 className="flex items-center justify-start text-lg font-semibold">Payment Settings</h2>
+        <h2 className="flex items-center justify-start text-xl font-semibold">Payment Settings</h2>
       </div>
 
       <Form {...form}>
@@ -70,7 +70,7 @@ export default function PaymentSettingsForm({
               render={({ field }) => (
                 <FormItem className="flex flex-col w-full md:w-1/2">
                   <FormLabel className="gap-0.5">
-                    Bonus Payment Cycle <span className="text-red-800">*</span>
+                    Bonus Payment Cycle <span className="text-danger">*</span>
                   </FormLabel>
                   <Select {...field} onValueChange={field.onChange}>
                     <FormControl>
@@ -93,7 +93,7 @@ export default function PaymentSettingsForm({
               render={({ field }) => (
                 <FormItem className="flex flex-col w-full md:w-1/2">
                   <FormLabel className="gap-0.5">
-                    Bonus Payment Tenure <span className="text-red-800">*</span>
+                    Bonus Payment Tenure <span className="text-danger">*</span>
                   </FormLabel>
                   <FormControl>
                     <Input
@@ -116,7 +116,7 @@ export default function PaymentSettingsForm({
               render={({ field }) => (
                 <FormItem className="flex flex-col w-full">
                   <FormLabel className="gap-0.5">
-                    Lead Referal Payment (BDT) <span className="text-red-800">*</span>
+                    Lead Referal Payment (BDT) <span className="text-danger">*</span>
                   </FormLabel>
                   <FormControl>
                     <Input {...field} className="w-auto" placeholder="Referal Payment" />
@@ -133,7 +133,7 @@ export default function PaymentSettingsForm({
               render={({ field }) => (
                 <FormItem className="flex flex-col w-full md:w-1/2">
                   <FormLabel className="gap-0.5">
-                    Regular Payment Cycle <span className="text-red-800">*</span>
+                    Regular Payment Cycle <span className="text-danger">*</span>
                   </FormLabel>
                   <FormControl>
                     <RadioGroup {...field} onValueChange={field.onChange}>

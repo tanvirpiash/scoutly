@@ -56,7 +56,7 @@ export default function DeleteMediaForm({ id }: { id: number }) {
             <Button
               type='button'
               variant='ghost'
-              className='hover:cursor-pointer relative bg-red-400 hover:bg-red-400/60 h-7 w-7'
+              className='hover:cursor-pointer relative bg-danger hover:bg-danger/70 h-7 w-7'
             />
           }
         >

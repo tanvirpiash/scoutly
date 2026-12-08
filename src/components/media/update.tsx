@@ -98,7 +98,7 @@ export default function UpdateMediaForm({ mediaItem }: { mediaItem: MediaItem })
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Media ID<span className='text-red-800'>*</span>
+                        Media ID<span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <Input {...field} disabled type='text' className='w-auto' placeholder='Media ID' />
@@ -113,7 +113,7 @@ export default function UpdateMediaForm({ mediaItem }: { mediaItem: MediaItem })
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Media Name<span className='text-red-800'>*</span>
+                        Media Name<span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <Input {...field} type='text' className='w-auto' placeholder='Media Name' />
@@ -131,7 +131,7 @@ export default function UpdateMediaForm({ mediaItem }: { mediaItem: MediaItem })
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Contact Number <span className='text-red-800'>*</span>
+                        Contact Number <span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <Input {...field} type='text' className='w-auto' placeholder='+8801|' />
@@ -146,7 +146,7 @@ export default function UpdateMediaForm({ mediaItem }: { mediaItem: MediaItem })
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Media Designation <span className='text-red-800'>*</span>
+                        Media Designation <span className='text-danger'>*</span>
                       </FormLabel>
                       <Select onValueChange={field.onChange} value={field.value} name={field.name}>
                         <FormControl>
@@ -174,7 +174,7 @@ export default function UpdateMediaForm({ mediaItem }: { mediaItem: MediaItem })
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Mobile Banking Type <span className='text-red-800'>*</span>
+                        Mobile Banking Type <span className='text-danger'>*</span>
                       </FormLabel>
                       <Select onValueChange={field.onChange} value={field.value} name={field.name}>
                         <FormControl>
@@ -199,7 +199,7 @@ export default function UpdateMediaForm({ mediaItem }: { mediaItem: MediaItem })
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Mobile Banking Number <span className='text-red-800'>*</span>
+                        Mobile Banking Number <span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <Input {...field} type='text' className='w-auto' placeholder='+8801|' />
@@ -338,7 +338,7 @@ export default function UpdateMediaForm({ mediaItem }: { mediaItem: MediaItem })
                   render={({ field }) => (
                     <FormItem>
                       <FormLabel>
-                        Media Address<span className='text-red-800'>*</span>
+                        Media Address<span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <Textarea

@@ -6,8 +6,8 @@ import { usePathname } from "next/navigation";
 export function HeaderBreadcrumb() {
   const pathname = usePathname();
   return (
-    <Breadcrumb className='ml-5 mt-4'>
-      <BreadcrumbList>
+    <Breadcrumb className='container mx-auto px-8 mt-6'>
+      <BreadcrumbList className='font-mono text-[11px] uppercase tracking-[0.12em]'>
         <BreadcrumbItem>
           <BreadcrumbLink render={<Link href='/' />}>Home</BreadcrumbLink>
         </BreadcrumbItem>

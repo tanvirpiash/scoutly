@@ -59,11 +59,12 @@ const LoginPage = () => {
 
   return (
     <Form {...form}>
-      <form onSubmit={form.handleSubmit(onSubmit)} className="pt-12 pb-24 px-6 bg-white flex flex-col gap-4">
-        <BrandLogo className="mx-auto md:hidden" />
-        <fieldset className="mb-11">
-          <h2 className="text-foreground text-2xl font-semibold text-center md:text-left mb-2.5">Hello Again!</h2>
-          <p className="text-foreground text-base font-normal text-center md:text-left">Welcome Back</p>
+      <form onSubmit={form.handleSubmit(onSubmit)} className="py-12 flex flex-col gap-4">
+        <BrandLogo className="mx-auto mb-6 md:hidden" />
+        <fieldset className="mb-8">
+          <p className="eyebrow text-center md:text-left mb-3">Sign in</p>
+          <h2 className="text-4xl font-semibold text-center md:text-left mb-2">Welcome back</h2>
+          <p className="text-muted-foreground text-base text-center md:text-left">Sign in to look after your scouts, leads and payouts.</p>
         </fieldset>
         <>
           <FormField
@@ -72,11 +73,11 @@ const LoginPage = () => {
             render={({ field }) => (
               <FormItem className="flex flex-col w-full">
                 <FormControl>
-                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-subtle focus-within:border-brand">
+                  <fieldset className="group flex items-center justify-start gap-3 px-4 py-3.5 rounded-lg border border-input bg-paper transition-[border-color,box-shadow] focus-within:border-brand focus-within:ring-[3px] focus-within:ring-brand/15">
                     <label htmlFor="identifier">
-                      <AiOutlineMail className="group-focus:text-brand text-subtle" />
+                      <AiOutlineMail className="text-subtle group-focus-within:text-brand transition-colors" />
                     </label>
-                    <input {...field} type="text" className="border-none outline-none" placeholder="Email" />
+                    <input {...field} type="text" className="w-full bg-transparent border-none outline-none placeholder:text-subtle" placeholder="Email" />
                   </fieldset>
                 </FormControl>
                 <FormMessage />
@@ -91,11 +92,11 @@ const LoginPage = () => {
             render={({ field }) => (
               <FormItem className="flex flex-col w-full">
                 <FormControl>
-                  <fieldset className="group flex items-center justify-start gap-2 px-7 py-5 rounded-4xl border border-subtle focus-within:border-brand mb-4">
+                  <fieldset className="group flex items-center justify-start gap-3 px-4 py-3.5 rounded-lg border border-input bg-paper transition-[border-color,box-shadow] focus-within:border-brand focus-within:ring-[3px] focus-within:ring-brand/15 mb-4">
                     <label htmlFor="password">
-                      <IoLockOpenOutline className="group-focus:text-brand text-subtle" />
+                      <IoLockOpenOutline className="text-subtle group-focus-within:text-brand transition-colors" />
                     </label>
-                    <input {...field} type="password" className="border-none outline-none" placeholder="Password" />
+                    <input {...field} type="password" className="w-full bg-transparent border-none outline-none placeholder:text-subtle" placeholder="Password" />
                   </fieldset>
                 </FormControl>
                 <FormMessage />
@@ -104,7 +105,7 @@ const LoginPage = () => {
           />
         </>
         <button
-          className="bg-brand hover:bg-brand/90 rounded-4xl text-brand-foreground font-semibold text-lg py-4 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer hover:opacity-80 transition-colors duration-300"
+          className="bg-brand hover:bg-brand-strong rounded-lg text-brand-foreground font-semibold text-base h-12 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer transition-colors duration-200"
           disabled={!form.formState.isValid || pending}
           type="submit"
         >
@@ -116,7 +117,7 @@ const LoginPage = () => {
               type="button"
               onClick={tryDemo}
               disabled={pending}
-              className="w-full rounded-4xl border-2 border-brand py-3.5 text-lg font-semibold text-brand-strong transition-colors duration-300 hover:bg-brand/10 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
+              className="w-full rounded-lg border border-brand-accent/60 bg-brand-accent/10 h-12 text-base font-semibold text-[color-mix(in_oklch,var(--brand-accent)_75%,var(--brand-deep))] transition-colors duration-200 hover:bg-brand-accent/20 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
             >
               {pending ? "Opening..." : "Try the demo"}
             </button>
@@ -127,7 +128,7 @@ const LoginPage = () => {
         )}
         {/* <p className="text-center">
           Don’t have an account?{" "}
-          <Link className="text-primary font-bold" href="/registration">
+          <Link className="text-brand font-semibold underline decoration-brand-accent decoration-2 underline-offset-4" href="/registration">
             Sign Up
           </Link>
         </p> */}

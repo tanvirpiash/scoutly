@@ -130,7 +130,7 @@ export const BonusPaymentColumns: ColumnDef<BonusPaymentRecord>[] = [
           break;
       }
       return (
-        <Badge variant="default" style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
+        <Badge variant="default" style={{ background: `color-mix(in oklch, ${color} 14%, transparent)` }}>
           <span style={{ color: color }}>{mobileBanking}</span>
         </Badge>
       );
