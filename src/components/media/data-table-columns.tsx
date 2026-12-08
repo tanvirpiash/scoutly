@@ -159,7 +159,7 @@ export const MediaItemColumns: ColumnDef<MediaItem>[] = [
           break;
       }
       return (
-        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 14%, transparent)` }}>
           <span style={{ color: color }}>{mobileBanking}</span>
         </Badge>
       );
@@ -235,7 +235,7 @@ export const MediaItemColumns: ColumnDef<MediaItem>[] = [
       }
 
       return (
-        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 14%, transparent)` }}>
           <span style={{ color: color }}>{verificationRate}%</span>
         </Badge>
       );
@@ -258,7 +258,7 @@ export const MediaItemColumns: ColumnDef<MediaItem>[] = [
       }
 
       return (
-        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 14%, transparent)` }}>
           <span style={{ color: color }}>{successRate}%</span>
         </Badge>
       );

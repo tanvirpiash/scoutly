@@ -76,7 +76,7 @@ export function DataTable<TData, TValue>({
         />
         <DataTableViewOptions table={table} />
       </div>
-      <div className='rounded-md border'>
+      <div className='overflow-hidden rounded-xl border border-rule bg-paper'>
         <Table>
           <TableHeader>
             {table.getHeaderGroups().map((headerGroup) => (

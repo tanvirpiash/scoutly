@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
+import { Fraunces, Geist, Geist_Mono } from "next/font/google";
 
 import { Toaster } from "@/components/ui/sonner";
 import { TRPCReactProvider } from "@/trpc/react";
@@ -11,10 +11,11 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
+// Variable serif for titles and the wordmark; the SOFT/WONK axes give it the hand-set notebook feel.
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
   subsets: ["latin"],
-  weight: ["500", "700"],
+  axes: ["SOFT", "WONK", "opsz"],
 });
 
 const geistMono = Geist_Mono({
@@ -57,7 +58,7 @@ export default function RootLayout({
         {/* Brand colours from src/lib/brand.ts, used by the Tailwind tokens in globals.css. */}
         <style>{brandCssVariables()}</style>
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable} ${spaceGrotesk.variable} antialiased bg-surface`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} ${fraunces.variable} font-sans antialiased bg-surface`}>
         <TRPCReactProvider>{children}</TRPCReactProvider>
         <Toaster />
       </body>

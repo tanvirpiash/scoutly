@@ -353,7 +353,7 @@ export function MediaRecordingsPlayer({ mediaId }: { mediaId: number }) {
                 </div>
               );
             })}
-          <div className="my-10 text-center text-slate-600">
+          <div className="my-10 text-center text-muted-foreground">
             {hasNextPage && (
               <div className="flex items-center justify-center" ref={scrollTrigger}>
                 <Loader className="animate-spin" size={40} />

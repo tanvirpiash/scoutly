@@ -8,35 +8,39 @@
  *   run `bun run brand:images` after changing them.
  */
 export const brand = {
-  /** Main brand colour ("Signal" coral): primary buttons, active navigation, highlights. */
-  brand: "#FF5B49",
-  /** Text/icons placed ON the brand colour (ink reads better on coral than white). */
-  brandForeground: "#13111C",
-  /** Darker coral: brand-coloured text on light backgrounds, hover states. */
-  brandStrong: "#C2341F",
-  /** Ink: the darkest brand shade (login panel, wordmark on light). */
-  brandDeep: "#13111C",
-  /** Light coral tint: soft backgrounds behind brand-coloured content, zebra rows. */
-  brandSoft: "#FFEDEA",
-  /** Secondary brand colour ("Iris"): secondary badges and accents. */
-  brandAccent: "#7C6CFF",
-  /** Lime: small highlights on dark backgrounds only (e.g. the social card). Never as text on light. */
-  highlight: "#CBF23D",
+  /** Main brand colour ("Forest"): primary buttons, active navigation, focus rings. */
+  brand: "#1E4032",
+  /** Text/icons placed ON the brand colour ("Paper"). */
+  brandForeground: "#F3EEE2",
+  /** Darker forest: brand-coloured text on light backgrounds, hover states, browser theme colour. */
+  brandStrong: "#163024",
+  /** Ink: the darkest brand shade (wordmark and headings on paper). */
+  brandDeep: "#18201B",
+  /** Light forest tint: soft backgrounds behind brand-coloured content, zebra rows. */
+  brandSoft: "#E6E9DF",
+  /** Secondary brand colour ("Terracotta"): the flag. Badges, accents, the active nav marker. */
+  brandAccent: "#D2603A",
+  /** Ochre: small highlights (underlines, chart accents, the social card). Never as body text on paper. */
+  highlight: "#E9B44C",
 
-  /** App chrome: header and sidebar background, and the text/icons on it. */
-  chrome: "#13111C",
-  chromeForeground: "#F2F1F6",
+  /** App chrome: header and sidebar background ("Forest"), and the text/icons on it. */
+  chrome: "#1E4032",
+  chromeForeground: "#F3EEE2",
 
-  /** Status colours. */
-  success: "#19B159",
-  danger: "#D73E5B",
-  warning: "#DE5D43",
-  info: "#0E9F8E",
-  neutral: "#9E9E9E",
+  /** Status colours, muted to sit on paper. */
+  success: "#3D7A4F",
+  danger: "#B23A2B",
+  warning: "#C0841C",
+  info: "#3B6C7A",
+  neutral: "#948E80",
 
-  /** Neutrals: page background behind cards ("Fog"), and subtle borders / placeholder icons. */
-  surface: "#F2F1F6",
-  subtle: "#979797",
+  /** Neutrals: page background ("Paper"), raised surfaces (cards, tables, dialogs) and hairlines / placeholder icons. */
+  surface: "#F3EEE2",
+  paper: "#FBF8F1",
+  rule: "#E2DACB",
+  subtle: "#A49C8C",
+  /** Secondary text on paper (captions, labels, placeholders). */
+  inkSoft: "#6B6658",
 
   /** Mobile banking provider colours (badges in tables). */
   bankBkash: "#E2136E",

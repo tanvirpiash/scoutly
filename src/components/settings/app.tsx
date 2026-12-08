@@ -49,9 +49,9 @@ export default function AppSettingsForm({ appSettingsDefaultValue }: { appSettin
   }
 
   return (
-    <div className="max-w-2xl shadow-[0px_10px_30px_0px] shadow-brand/5 rounded-xl p-6">
+    <div className="max-w-2xl rounded-xl border border-rule bg-paper p-6">
       <div className="mb-8">
-        <h2 className="flex items-center justify-start text-lg font-semibold">App Settings</h2>
+        <h2 className="flex items-center justify-start text-xl font-semibold">App Settings</h2>
       </div>
 
       <Form {...form}>
@@ -63,7 +63,7 @@ export default function AppSettingsForm({ appSettingsDefaultValue }: { appSettin
               render={({ field }) => (
                 <FormItem className="flex flex-col w-full md:w-1/2">
                   <FormLabel>
-                    Contact Number <span className="text-red-800">*</span>
+                    Contact Number <span className="text-danger">*</span>
                   </FormLabel>
                   <FormControl>
                     <Input {...field} type="text" placeholder="+8801|" />
@@ -78,7 +78,7 @@ export default function AppSettingsForm({ appSettingsDefaultValue }: { appSettin
               render={({ field }) => (
                 <FormItem className="flex flex-col w-full md:w-1/2">
                   <FormLabel>
-                    WhatsApp Number <span className="text-red-800">*</span>
+                    WhatsApp Number <span className="text-danger">*</span>
                   </FormLabel>
                   <FormControl>
                     <Input {...field} type="text" placeholder="+8801|" />
@@ -96,7 +96,7 @@ export default function AppSettingsForm({ appSettingsDefaultValue }: { appSettin
               render={({ field }) => (
                 <FormItem className="flex flex-col">
                   <FormLabel>
-                    Terms & Conditions <span className="text-red-800">*</span>
+                    Terms & Conditions <span className="text-danger">*</span>
                   </FormLabel>
                   <FormControl>
                     <div className="max-w-sm md:max-w-[calc(672px-48px)]">

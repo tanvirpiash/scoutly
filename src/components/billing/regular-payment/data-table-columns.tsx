@@ -142,7 +142,7 @@ export const RegularPaymentsColumns: ColumnDef<RegularPaymentRecord>[] = [
           break;
       }
       return (
-        <Badge variant="default" className="bg-brand-soft">
+        <Badge variant="outline" className="border-rule bg-paper">
           <span style={{ color: color }}>{mobileBanking}</span>
         </Badge>
       );

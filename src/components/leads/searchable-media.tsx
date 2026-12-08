@@ -113,7 +113,7 @@ export default function SearchableMediaEntities({ field }: { field: ControllerRe
                 </Empty>
               )}
               {hasNextPage && (
-                <div className='my-10 text-center text-slate-600'>
+                <div className='my-10 text-center text-muted-foreground'>
                   <div className='flex items-center justify-center' ref={scrollTrigger}>
                     <Loader className='animate-spin' size={40} />
                   </div>

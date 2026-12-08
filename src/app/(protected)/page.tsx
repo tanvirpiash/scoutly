@@ -2,7 +2,7 @@ import ClientPaymentDashboard from "@/components/dashboard/client-payment-dashbo
 
 export default function HomePage() {
   return (
-    <div className='mx-auto bg-white'>
+    <div className='mx-auto'>
       <ClientPaymentDashboard />
     </div>
   );

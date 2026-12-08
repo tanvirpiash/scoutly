@@ -152,7 +152,7 @@ export const LeadsColumns: ColumnDef<LeadItem>[] = [
       }
 
       return (
-        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 14%, transparent)` }}>
           <span style={{ color: color }}>{type}</span>
         </Badge>
       );
@@ -209,7 +209,7 @@ export const LeadsColumns: ColumnDef<LeadItem>[] = [
           break;
       }
       return (
-        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 14%, transparent)` }}>
           <span style={{ color: color }}>{paymentStatus}</span>
         </Badge>
       );
@@ -228,14 +228,14 @@ export const LeadsColumns: ColumnDef<LeadItem>[] = [
           color = "var(--neutral)";
           break;
         case "Verified":
-          color = "var(--brand)";
+          color = "var(--brand-accent)";
           break;
         default:
           color = "var(--danger)";
           break;
       }
       return (
-        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 14%, transparent)` }}>
           <span style={{ color: color }}>{status}</span>
         </Badge>
       );
@@ -254,7 +254,7 @@ export const LeadsColumns: ColumnDef<LeadItem>[] = [
           color = "var(--neutral)";
           break;
         case "Won":
-          color = "var(--brand-strong)";
+          color = "var(--success)";
           break;
         case "Lost":
           color = "var(--warning)";
@@ -264,7 +264,7 @@ export const LeadsColumns: ColumnDef<LeadItem>[] = [
           break;
       }
       return (
-        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 10%, transparent)` }}>
+        <Badge variant='default' style={{ background: `color-mix(in oklch, ${color} 14%, transparent)` }}>
           <span style={{ color: color }}>{result}</span>
         </Badge>
       );

@@ -37,75 +37,59 @@ export function NavMain({
   const { toggleSidebar, isMobile, open } = useSidebar();
   const [isOpen, setIsOpen] = useState(false);
   return (
-    <SidebarGroup className='p-0 m-0 py-10'>
-      <SidebarMenu className='space-y-1'>
+    <SidebarGroup className='p-0 m-0 py-8'>
+      <p className='eyebrow px-6 pb-3 text-chrome-foreground/45 group-data-[collapsible=icon]:hidden'>Navigate</p>
+      <SidebarMenu className='gap-1'>
         {items.map((item) => (
           <Collapsible
             key={item.title}
             open={isOpen}
             onOpenChange={setIsOpen}
-            render={
-              <SidebarMenuItem
-                className={`${open ? "ml-4" : "ml-8"}`}
-                style={{
-                  background: item.url === pathname ? "var(--surface)" : "var(--chrome)",
-                  padding: !open ? "12px 0 12px 12px" : "0px",
-                  borderRadius: "16px 0 0 16px",
-                }}
-              />
-            }
+            render={<SidebarMenuItem className='px-3' />}
           >
-            <SidebarMenuButton
-              className='h-14'
-              size='lg'
-              tooltip={item.title}
-              render={
-                <Link
-                  className={`flex items-center gap-3 relative py-2 focus-visible:ring-0!`}
-                  style={{
-                    justifyContent: open ? "flex-start" : "center",
-                    background: item.url === pathname ? "var(--surface)" : "var(--chrome)",
-                    zIndex: item.url === pathname ? 10 : "auto",
-                    borderRadius: !open ? "100%" : "12px",
-                  }}
-                  href={item.url}
-                  onClick={(e) => {
-                    if (item.items?.length) {
-                      e.preventDefault();
-                      setIsOpen(!isOpen);
-                      if (!open) {
-                        toggleSidebar();
-                      }
-                    }
-                  }}
-                />
-              }
-            >
-              <div
-                style={{ background: item.url === pathname ? "var(--brand)" : "transparent" }}
-                className={`flex items-center justify-center rounded-full p-3 ${
-                  item.url === pathname && "shadow-[0px_5px_10px_0px_rgba(0,0,0,0.2)"
-                }]`}
-              >
-                <item.icon size={17} color={item.url === pathname ? "var(--brand-foreground)" : "var(--chrome-foreground)"} />
-              </div>
-              <span
-                className={`text-base font-medium ${item.url === pathname ? "text-brand-deep font-semibold" : "text-chrome-foreground/80"}`}
-                style={{ display: open ? "inline-block" : "none" }}
-              >
-                {item.title}
-              </span>
-            </SidebarMenuButton>
-            {item.url === pathname && (
-              <>
-                <span className='absolute -top-6 right-0 h-6 w-6 bg-surface z-10'>
-                  <span className='absolute top-0 right-0 h-6 w-6 bg-chrome rounded-br-full' />
-                </span>
-                <span className='absolute -bottom-6 right-0 h-6 w-6 bg-surface z-10'>
-                  <span className='absolute bottom-0 right-0 h-6 w-6 bg-chrome rounded-tr-full' />
-                </span>
-              </>
-            )}
+            {(() => {
+              // A parent (Billing) counts as active while one of its pages is open.
+              const active = item.items?.length
+                ? item.items.some((sub) => sub.url === pathname)
+                : item.url === pathname;
+              return (
+                <SidebarMenuButton
+                  className={`h-11 rounded-md transition-colors focus-visible:ring-sidebar-ring group-data-[collapsible=icon]:mx-auto group-data-[collapsible=icon]:size-11! group-data-[collapsible=icon]:justify-center ${
+                    active
+                      ? "bg-chrome-foreground/10 hover:bg-chrome-foreground/12"
+                      : "hover:bg-chrome-foreground/6"
+                  }`}
+                  size='lg'
+                  isActive={active}
+                  tooltip={item.title}
+                  render={
+                    <Link
+                      className='relative flex items-center gap-3'
+                      href={item.url}
+                      onClick={(e) => {
+                        if (item.items?.length) {
+                          e.preventDefault();
+                          setIsOpen(!isOpen);
+                          if (!open) {
+                            toggleSidebar();
+                          }
+                        }
+                      }}
+                    />
+                  }
+                >
+                  {/* Terracotta marker on the active row, like a flag on the map. */}
+                  <span
+                    aria-hidden
+                    className={`absolute left-0 top-2.5 bottom-2.5 w-[3px] bg-brand-accent transition-opacity ${active ? "opacity-100" : "opacity-0"}`}
+                  />
+                  <item.icon size={17} color={active ? "var(--brand-accent)" : "var(--chrome-foreground)"} className='shrink-0 opacity-90' />
+                  <span className={`text-[0.95rem] group-data-[collapsible=icon]:hidden ${active ? "font-semibold text-chrome-foreground" : "font-medium text-chrome-foreground/70"}`}>
+                    {item.title}
+                  </span>
+                </SidebarMenuButton>
+              );
+            })()}
             {item.items?.length && (
               <>
                 <CollapsibleTrigger render={<SidebarMenuAction className='data-panel-open:rotate-90 size-8 z-50' />}>

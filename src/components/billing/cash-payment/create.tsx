@@ -71,7 +71,7 @@ export default function CreateCashPaymentForm() {
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Media ID & Name <span className='text-red-800'>*</span>
+                        Media ID & Name <span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <div className='w-full'>
@@ -88,7 +88,7 @@ export default function CreateCashPaymentForm() {
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Lead ID <span className='text-red-800'>*</span>
+                        Lead ID <span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <div className='w-full'>
@@ -116,7 +116,7 @@ export default function CreateCashPaymentForm() {
                   render={({ field }) => (
                     <FormItem className='flex flex-col w-full md:w-1/2'>
                       <FormLabel className='gap-0.5'>
-                        Payment Amount <span className='text-red-800'>*</span>
+                        Payment Amount <span className='text-danger'>*</span>
                       </FormLabel>
                       <FormControl>
                         <Input {...field} type='text' className='w-auto' placeholder='Payment Amount' />
@@ -157,7 +157,7 @@ export default function CreateCashPaymentForm() {
                 render={({ field }) => (
                   <FormItem>
                     <FormLabel>
-                      Remarks<span className='text-red-800'>*</span>
+                      Remarks<span className='text-danger'>*</span>
                     </FormLabel>
                     <FormControl>
                       <Textarea {...field} placeholder='Remarks' className='resize-none w-full' />

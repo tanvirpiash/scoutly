@@ -35,8 +35,8 @@ export default function AcknowledgementForm({
           <AlertDialogHeader>
             <AlertDialogTitle>Import File Status</AlertDialogTitle>
             <AlertDialogDescription render={<div key={JSON.stringify(importResult)} />}>
-              <p className='mb-2 text-base font-medium text-green-600'>Accepted Rows: {importResult.success_count}</p>
-              <p className='mb-2 text-base font-medium text-red-600'>Rejected Rows: ({importResult.failed_count})</p>
+              <p className='mb-2 text-base font-medium text-success'>Accepted Rows: {importResult.success_count}</p>
+              <p className='mb-2 text-base font-medium text-danger'>Rejected Rows: ({importResult.failed_count})</p>
               <div className='max-h-96 max-w-full overflow-auto'>
                 <Table className=''>
                   <TableHeader className='sticky top-0'>
@@ -48,7 +48,7 @@ export default function AcknowledgementForm({
                   </TableHeader>
                   <TableBody>
                     {importResult.failed_rows.map((failedRow, index) => (
-                      <TableRow className='text-black' key={`${failedRow.row}-${index}`}>
+                      <TableRow className='text-foreground' key={`${failedRow.row}-${index}`}>
                         <TableCell className='font-medium'>{failedRow.row}</TableCell>
                         <TableCell className='align-top'>
                           <ul className='my-6 ml-6 list-disc [&>li]:mt-2'>

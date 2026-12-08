@@ -1,4 +1,5 @@
 "use client";
+import { PageTitle } from "@/components/layout/page-title";
 import { useIsClient } from "@/hooks/use-is-client";
 
 import { useSidebar } from "@/components/ui/sidebar";
@@ -26,15 +27,15 @@ function RegularPaymentHeaderContent() {
   }, [windowWidth, state]);
 
   return (
-    <header style={{ width: headerWidth }} className="mb-6 flex items-center justify-between">
-      <h1 className="text-2xl font-bold mb-4">List of Regular Payments</h1>
+    <header style={{ width: headerWidth }} className="mb-2 flex flex-wrap items-end justify-between gap-4 border-b border-rule pb-5">
+      <PageTitle eyebrow="Billing" title="Regular payments" />
     </header>
   );
 }
 
 function RegularPaymentHeaderFallback() {
   return (
-    <header className="mb-6 flex items-center justify-between">
+    <header className="mb-2 flex flex-wrap items-end justify-between gap-4 border-b border-rule pb-5">
       <Skeleton className="h-8 w-48" />
       <Skeleton className="h-10 w-32" />
     </header>
